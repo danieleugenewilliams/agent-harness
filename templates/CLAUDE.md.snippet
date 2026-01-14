@@ -1,0 +1,37 @@
+## Agent Harness
+
+Use the agent harness to track session progress and maintain context across conversations.
+
+### Session Workflow
+
+1. **Start session**: Run `/startup` or `./scripts/harness.sh startup`
+2. **Track work**: Log work items, blockers, and notes as you progress
+3. **End session**: Run `./scripts/harness.sh end` to generate summary
+
+### Quick Commands
+
+```bash
+./scripts/harness.sh startup              # Initialize session
+./scripts/harness.sh work "description"   # Log work item
+./scripts/harness.sh complete             # Mark work done
+./scripts/harness.sh blocker "issue"      # Log blocker
+./scripts/harness.sh end                  # End session
+```
+
+### State File
+
+Session state is tracked in `.claude/harness.local.md`. This file:
+- Links to GitHub Issues for feature tracking
+- Maintains work log with timestamps
+- Preserves notes and blockers
+- Generates summaries for handoff
+
+### Local Memory Integration
+
+If [Local Memory](https://localmemory.co) is installed:
+- Session context loads automatically via `bootstrap`
+- Work items stored as observations (L0)
+- Session summaries stored as learnings (L1)
+- Action recommendations generated via `predict`
+
+Set `LOCAL_MEMORY_PATH` if the binary isn't in your PATH.

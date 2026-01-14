@@ -1,0 +1,26 @@
+---
+session_id: ""
+started_at: ""
+github_issue: null
+github_branch: ""
+last_updated: ""
+local_memory_available: false
+---
+
+## Current Focus
+<!-- Describe what you're working on -->
+
+## Work Log
+<!-- Log work items with timestamps -->
+<!-- - [x] HH:MM - Completed item -->
+<!-- - [ ] HH:MM - Started item -->
+
+## Blockers
+- None
+
+## Notes
+<!-- Add notes for context -->
+
+## Session Summary (for handoff)
+<!-- Completed: ... -->
+<!-- Next: ... -->
